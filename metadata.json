@@ -1,0 +1,9 @@
+
+{
+  "name": "Voyages - Tu Gestión de Viajes",
+  "description": "Tu cuaderno de viaje inteligente para gestionar itinerarios, documentos, equipaje y tareas.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
